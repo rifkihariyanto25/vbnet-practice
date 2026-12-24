@@ -27,6 +27,10 @@ Terurut: 1 2 5 9
 
 Use a dot for decimals.
 
+## Tech Stack
+
+VB.NET, .NET 8
+
 ## Project Structure
 
 | File | Role |
@@ -34,7 +38,14 @@ Use a dot for decimals.
 | `Latihan/Program.vb` | Menu and input |
 | `Latihan/Soal.vb` | Exercise logic |
 
-## Run
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/rifkihariyanto25/vbnet-practice.git
+cd vbnet-practice
+```
 
 Requires the .NET 8 SDK.
 
